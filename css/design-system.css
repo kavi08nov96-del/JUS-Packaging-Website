@@ -1,0 +1,63 @@
+/* JUS Packaging Solutions — Phase 4 design system */
+:root {
+  color-scheme: light;
+  --jus-brand: #5b1769;
+  --jus-brand-hover: #4a1157;
+  --jus-brand-bright: #8b2c91;
+  --jus-brand-tint: #f6eef8;
+  --jus-ink: #24122e;
+  --jus-text: #333333;
+  --jus-muted: #666666;
+  --jus-surface: #ffffff;
+  --jus-surface-soft: #faf7fc;
+  --jus-border: #e6d8ea;
+  --jus-focus: #b23bb8;
+  --jus-danger: #b42318;
+  --jus-success: #1b7a3d;
+  --jus-radius-sm: 8px;
+  --jus-radius-md: 12px;
+  --jus-radius-lg: 18px;
+  --jus-shadow-sm: 0 4px 14px rgba(36,18,46,.07);
+  --jus-shadow-md: 0 12px 32px rgba(36,18,46,.12);
+  --jus-content-width: 1280px;
+  --jus-space-1: 4px;
+  --jus-space-2: 8px;
+  --jus-space-3: 12px;
+  --jus-space-4: 16px;
+  --jus-space-6: 24px;
+  --jus-space-8: 32px;
+  --jus-space-12: 48px;
+}
+html { scroll-padding-top: 100px; text-size-adjust: 100%; -webkit-text-size-adjust: 100%; }
+body { color: var(--jus-text); background: var(--jus-surface); }
+button, input, select, textarea { font: inherit; }
+button:disabled { cursor: not-allowed; opacity: .65; }
+img { height: auto; }
+:focus-visible { outline: 3px solid var(--jus-focus); outline-offset: 3px; }
+::selection { color: #fff; background: var(--jus-brand); }
+.container { width: min(100% - 48px, var(--jus-content-width)); margin-inline: auto; }
+.btn, .btn-primary, .btn-submit, .btn-header-quote { transition: background-color .2s ease, color .2s ease, border-color .2s ease, transform .2s ease, box-shadow .2s ease; }
+.btn:active, .btn-primary:active, .btn-submit:active { transform: translateY(1px); }
+.form-field input, .form-field select, .form-field textarea, .input-wrap input, .input-wrap select, .input-wrap textarea {
+  min-height: 46px; border-radius: var(--jus-radius-sm); border: 1px solid var(--jus-border); transition: border-color .18s ease, box-shadow .18s ease;
+}
+.form-field textarea, .input-wrap textarea { min-height: 112px; resize: vertical; }
+.form-field input:focus, .form-field select:focus, .form-field textarea:focus,
+.input-wrap input:focus, .input-wrap select:focus, .input-wrap textarea:focus {
+  outline: none; border-color: var(--jus-brand-bright); box-shadow: 0 0 0 3px rgba(139,44,145,.13);
+}
+.form-field .invalid, .input-wrap .invalid { border-color: var(--jus-danger) !important; }
+.form-status { border-radius: var(--jus-radius-sm); }
+.form-status:empty { display: none; }
+.field-error { color: var(--jus-danger); }
+@media (max-width: 600px) { .container { width: min(100% - 36px, var(--jus-content-width)); } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
+
+.form-trap { position: absolute !important; width: 1px !important; height: 1px !important; padding: 0 !important; margin: -1px !important; overflow: hidden !important; clip: rect(0,0,0,0) !important; white-space: nowrap !important; border: 0 !important; }
+
+
+/* Generated packaging photography */
+.img-placeholder.has-image{display:block;overflow:hidden;padding:0;border:0;background:#f4eef6;animation:none}
+.img-placeholder.has-image img{display:block;width:100%;height:100%;min-height:100%;object-fit:cover;object-position:center;border-radius:inherit;transition:transform .55s ease}
+.product-card:hover .img-placeholder.has-image img,.mfg-card:hover .img-placeholder.has-image img,.gallery-item:hover .img-placeholder.has-image img{transform:scale(1.045)}
+@media(prefers-reduced-motion:reduce){.img-placeholder.has-image img{transition:none}}

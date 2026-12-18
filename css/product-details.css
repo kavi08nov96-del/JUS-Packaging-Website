@@ -1,0 +1,254 @@
+/* JUS Packaging Solutions — Product Detail Page */
+.pd-main {
+  background: var(--white);
+  padding: 28px 0 72px;
+}
+
+.pd-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.pd-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text-light);
+  margin-bottom: 24px;
+}
+
+.pd-breadcrumb a {
+  color: var(--primary);
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pd-breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.pd-breadcrumb .sep {
+  opacity: 0.45;
+}
+
+.pd-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  gap: 36px;
+  align-items: start;
+}
+
+.pd-image-card {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 16px;
+  background: #f2f1f4;
+  border: 1.5px solid var(--border);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  margin-bottom: 26px;
+}
+
+.pd-image-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.pd-title {
+  font-size: clamp(26px, 3vw, 34px);
+  font-weight: 800;
+  color: var(--dark);
+  line-height: 1.2;
+  margin: 0 0 14px;
+}
+
+.pd-overview {
+  font-size: 15.5px;
+  line-height: 1.7;
+  color: var(--text);
+  margin: 0 0 32px;
+}
+
+.pd-features-section {
+  margin-bottom: 34px;
+}
+
+.pd-features-section h2 {
+  font-size: clamp(22px, 2.5vw, 28px);
+  font-weight: 800;
+  color: var(--dark);
+  margin: 0 0 18px;
+}
+
+.pd-features-list {
+  list-style: disc;
+  padding-left: 20px;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.pd-features-list li {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+.pd-features-list li strong {
+  display: block;
+  color: var(--dark);
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.pd-related-note {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+
+.btn-outline-pd {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: 1.5px solid var(--primary);
+  color: var(--primary);
+  background: transparent;
+  font-weight: 700;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.btn-outline-pd:hover {
+  background: var(--primary-soft);
+}
+
+.pd-call-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+/* Sticky Quote Card */
+.pd-sidebar {
+  position: sticky;
+  top: 96px;
+}
+
+.pd-quote-card {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 28px 24px;
+  box-shadow: 0 10px 30px rgba(36, 18, 46, 0.08);
+}
+
+.pd-quote-card h2 {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--dark);
+  margin: 0 0 20px;
+}
+
+.pd-field {
+  margin-bottom: 14px;
+}
+
+.pd-field label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--dark);
+  margin-bottom: 6px;
+}
+
+.pd-field input,
+.pd-field textarea {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 11px 12px;
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--text);
+  background: #ffffff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pd-field input:focus,
+.pd-field textarea:focus {
+  outline: none;
+  border-color: var(--primary-light);
+  box-shadow: 0 0 0 3px rgba(139, 44, 145, 0.14);
+}
+
+.pd-submit-btn {
+  width: 100%;
+  padding: 13px 16px;
+  border: none;
+  border-radius: 8px;
+  background: var(--primary);
+  color: #ffffff;
+  font-size: 14.5px;
+  font-weight: 700;
+  margin-top: 4px;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.pd-submit-btn:hover {
+  background: var(--primary-light);
+  transform: translateY(-1px);
+}
+
+.pd-form-status {
+  display: none;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.pd-form-status.success {
+  display: block;
+  background: #e8f5e9;
+  color: var(--success);
+  border: 1px solid #b7dfba;
+}
+
+.pd-form-status.error {
+  display: block;
+  background: #fdecea;
+  color: var(--error);
+  border: 1px solid #f5c2be;
+}
+
+@media (max-width: 960px) {
+  .pd-layout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .pd-sidebar {
+    position: static;
+  }
+}

@@ -1,0 +1,1 @@
+Add the approved JUS Packaging Solutions logo in this folder. Update the logo image path in components/header.html and components/footer.html when ready. The logo placeholders have intentionally been left blank.

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Product Details | JUS Packaging Solutions</title>
+<meta name="description" content="Detailed specifications, features, and instant quote request for JUS Packaging Solutions products."/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<link href="css/shared.css" rel="stylesheet"/>
+<link href="css/shell.css" rel="stylesheet"/>
+<link href="css/design-system.css" rel="stylesheet"/>
+<link href="css/product-details.css" rel="stylesheet"/>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<div data-include="components/header.html"></div>
+<main id="main-content" class="pd-main">
+  <div class="container pd-container">
+    <nav class="pd-breadcrumb" aria-label="Breadcrumb">
+      <a href="products.html"><i class="fa-solid fa-arrow-left"></i> Back to Products</a>
+      <span class="sep">/</span>
+      <span id="pdCategory">Products</span>
+      <span class="sep">/</span>
+      <span id="pdCrumbTitle">Product Details</span>
+    </nav>
+
+    <div class="pd-layout">
+      <div class="pd-content">
+        <div class="pd-image-card">
+          <img id="pdImage" src="assets/images/products/pp-partition.webp" alt="Product Image" decoding="async"/>
+        </div>
+
+        <h1 class="pd-title" id="pdTitle">PP Partition</h1>
+        <p class="pd-overview" id="pdOverview"></p>
+
+        <section class="pd-features-section" id="pdFeaturesSection">
+          <h2>Features</h2>
+          <ul class="pd-features-list" id="pdFeaturesList"></ul>
+        </section>
+
+        <div class="pd-related-note">
+          <a class="btn btn-outline-pd" href="products.html"><i class="fa-solid fa-grid-2"></i> Explore All Products</a>
+          <a class="btn btn-primary pd-call-btn" href="tel:+919840973544"><i class="fa-solid fa-phone"></i> Call Us Now</a>
+        </div>
+      </div>
+
+      <aside class="pd-sidebar" aria-label="Request a quote">
+        <div class="pd-quote-card">
+          <h2>Get a Quote</h2>
+          <div class="pd-form-status" id="pdFormStatus" role="status" aria-live="polite"></div>
+          <form id="pdQuoteForm" novalidate>
+            <input type="hidden" id="pdProductInput" name="product" value=""/>
+            <div class="pd-field">
+              <label for="pdName">Name</label>
+              <input id="pdName" name="name" type="text" placeholder="Your name" required/>
+            </div>
+            <div class="pd-field">
+              <label for="pdEmail">Email</label>
+              <input id="pdEmail" name="email" type="email" placeholder="you@company.com" required/>
+            </div>
+            <div class="pd-field">
+              <label for="pdMessage">Message</label>
+              <textarea id="pdMessage" name="message" rows="5" placeholder="Sizes, quantity, delivery location..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary pd-submit-btn" id="pdSubmitBtn">Get a Quote</button>
+          </form>
+        </div>
+      </aside>
+    </div>
+  </div>
+</main>
+<div data-include="components/footer.html"></div>
+<script data-page-script="js/product-details.js" defer src="js/site-shell.js"></script>
+</body>
+</html>
